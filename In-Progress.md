@@ -17,3 +17,8 @@
 <p>Everything is setup, except for overlay for if room needs password</p>
 
 <hr />
+
+Misc:
+
+Make enter key submit name entry
+
