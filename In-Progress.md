@@ -2,8 +2,13 @@
 
 <hr />
 
-<h3>Create a list of rooms</h3>
 
+Misc:
+
+Make enter key submit name entry
+
+<h1>COMPLETE</h1>
+<h3>Create a list of rooms</h3>
 <p>Each list item should have:</p>
 
 <pre>
@@ -14,11 +19,4 @@
 
 <p>If room requires password, open an overlay for user to enter password</p>
 
-<p>Everything is setup, except for overlay for if room needs password</p>
-
 <hr />
-
-Misc:
-
-Make enter key submit name entry
-
